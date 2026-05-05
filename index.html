@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="UTF-8">
+  <title>Game Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <button onclick="toggleMode()">Toggle Mode</button>
 
+  <!-- Toggle Switch -->
+  <label class="switch">
+    <input type="checkbox" id="modeToggle">
+    <span class="slider"></span>
+  </label>
+
+  <!-- Game Mode -->
   <div id="game">
     <div id="world">
       <div class="area" style="left:300px; top:200px;">About</div>
@@ -14,9 +22,10 @@
     <div id="player"></div>
   </div>
 
-  <div id="normal" style="display:none;">
+  <!-- Normal Website -->
+  <div id="normal">
     <h1>My Website</h1>
-    <p>About / Projects / Contact</p>
+    <p>About | Projects | Contact</p>
   </div>
 
   <script src="script.js"></script>
